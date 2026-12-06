@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "warehouse-counting-easy-100-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 100,
+    "question": "How many red packages are on the shelves?",
+    "answer": "0",
+    "image": "images/warehouse-counting-easy-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-100",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-101-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 101,
+    "question": "How many green packages are on the shelves?",
+    "answer": "1",
+    "image": "images/warehouse-counting-easy-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-102-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 102,
+    "question": "How many red packages are on the shelves?",
+    "answer": "1",
+    "image": "images/warehouse-counting-easy-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-103-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 103,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "1",
+    "image": "images/warehouse-counting-easy-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-103",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-104-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 104,
+    "question": "How many green packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-easy-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-104",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-105-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 105,
+    "question": "How many orange packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-easy-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-105",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-106-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 106,
+    "question": "How many red packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-easy-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-106",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-107-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 107,
+    "question": "How many orange packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-easy-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-107",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-108-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 108,
+    "question": "How many green packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-easy-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-108",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-109-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 109,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "0",
+    "image": "images/warehouse-counting-easy-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-110-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 110,
+    "question": "How many green packages are on the shelves?",
+    "answer": "6",
+    "image": "images/warehouse-counting-easy-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-110",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-easy-111-counterfactual",
+    "category": "counting",
+    "difficulty": "easy",
+    "seed": 111,
+    "question": "How many green packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-easy-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-easy-111",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-100-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 100,
+    "question": "How many purple packages are on the shelves?",
+    "answer": "5",
+    "image": "images/warehouse-counting-medium-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-100",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-101-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 101,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-medium-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-101",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-102-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 102,
+    "question": "How many red packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-medium-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-102",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-103-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 103,
+    "question": "How many purple packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-medium-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-104-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 104,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-medium-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-104",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-105-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 105,
+    "question": "How many green packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-medium-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-105",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-106-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 106,
+    "question": "How many green packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-medium-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-106",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-107-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 107,
+    "question": "How many red packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-medium-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-107",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-108-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 108,
+    "question": "How many purple packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-medium-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-108",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-109-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 109,
+    "question": "How many purple packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-medium-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-110-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 110,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-medium-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-110",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-medium-111-counterfactual",
+    "category": "counting",
+    "difficulty": "medium",
+    "seed": 111,
+    "question": "How many green packages are on the shelves?",
+    "answer": "5",
+    "image": "images/warehouse-counting-medium-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-medium-111",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-100-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 100,
+    "question": "How many purple packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-hard-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-100",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-101-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 101,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-hard-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-102-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 102,
+    "question": "How many orange packages are on the shelves?",
+    "answer": "5",
+    "image": "images/warehouse-counting-hard-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-103-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 103,
+    "question": "How many red packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-hard-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-103",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-104-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 104,
+    "question": "How many teal packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-hard-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-104",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-105-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 105,
+    "question": "How many orange packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-hard-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-105",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-106-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 106,
+    "question": "How many blue packages are on the shelves?",
+    "answer": "4",
+    "image": "images/warehouse-counting-hard-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-106",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-107-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 107,
+    "question": "How many red packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-hard-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-107",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-108-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 108,
+    "question": "How many teal packages are on the shelves?",
+    "answer": "2",
+    "image": "images/warehouse-counting-hard-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-108",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-109-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 109,
+    "question": "How many red packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-hard-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-109",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-110-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 110,
+    "question": "How many teal packages are on the shelves?",
+    "answer": "6",
+    "image": "images/warehouse-counting-hard-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-110",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-counting-hard-111-counterfactual",
+    "category": "counting",
+    "difficulty": "hard",
+    "seed": 111,
+    "question": "How many red packages are on the shelves?",
+    "answer": "3",
+    "image": "images/warehouse-counting-hard-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-counting-hard-111",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-100-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 100,
+    "question": "What color package is 1 position(s) left of the purple package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-easy-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-100",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-101-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 101,
+    "question": "What color package is 1 position(s) left of the red package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-easy-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-102-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 102,
+    "question": "What color package is 1 position(s) left of the red package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-easy-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-102",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-103-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 103,
+    "question": "What color package is 1 position(s) left of the blue package?",
+    "answer": "teal",
+    "image": "images/warehouse-spatial-easy-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-104-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 104,
+    "question": "What color package is 1 position(s) left of the purple package?",
+    "answer": "teal",
+    "image": "images/warehouse-spatial-easy-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-104",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-105-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 105,
+    "question": "What color package is 1 position(s) left of the red package?",
+    "answer": "orange",
+    "image": "images/warehouse-spatial-easy-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-105",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-106-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 106,
+    "question": "What color package is 1 position(s) left of the teal package?",
+    "answer": "red",
+    "image": "images/warehouse-spatial-easy-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-106",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-107-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 107,
+    "question": "What color package is 1 position(s) left of the teal package?",
+    "answer": "red",
+    "image": "images/warehouse-spatial-easy-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-107",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-108-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 108,
+    "question": "What color package is 1 position(s) left of the orange package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-easy-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-108",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-109-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 109,
+    "question": "What color package is 1 position(s) left of the teal package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-easy-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-110-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 110,
+    "question": "What color package is 1 position(s) left of the red package?",
+    "answer": "orange",
+    "image": "images/warehouse-spatial-easy-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-110",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-easy-111-counterfactual",
+    "category": "spatial",
+    "difficulty": "easy",
+    "seed": 111,
+    "question": "What color package is 1 position(s) left of the green package?",
+    "answer": "teal",
+    "image": "images/warehouse-spatial-easy-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-easy-111",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-100-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 100,
+    "question": "What color package is 2 position(s) left of the blue package?",
+    "answer": "orange",
+    "image": "images/warehouse-spatial-medium-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-100",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-101-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 101,
+    "question": "What color package is 2 position(s) left of the blue package?",
+    "answer": "red",
+    "image": "images/warehouse-spatial-medium-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-101",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-102-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 102,
+    "question": "What color package is 2 position(s) left of the purple package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-medium-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-102",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-103-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 103,
+    "question": "What color package is 2 position(s) left of the green package?",
+    "answer": "purple",
+    "image": "images/warehouse-spatial-medium-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-104-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 104,
+    "question": "What color package is 2 position(s) left of the orange package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-medium-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-104",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-105-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 105,
+    "question": "What color package is 2 position(s) left of the teal package?",
+    "answer": "orange",
+    "image": "images/warehouse-spatial-medium-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-105",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-106-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 106,
+    "question": "What color package is 2 position(s) left of the orange package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-medium-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-106",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-107-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 107,
+    "question": "What color package is 2 position(s) left of the purple package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-medium-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-107",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-108-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 108,
+    "question": "What color package is 2 position(s) left of the red package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-medium-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-108",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-109-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 109,
+    "question": "What color package is 2 position(s) left of the red package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-medium-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-109",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-110-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 110,
+    "question": "What color package is 2 position(s) left of the green package?",
+    "answer": "purple",
+    "image": "images/warehouse-spatial-medium-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-110",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-medium-111-counterfactual",
+    "category": "spatial",
+    "difficulty": "medium",
+    "seed": 111,
+    "question": "What color package is 2 position(s) left of the teal package?",
+    "answer": "blue",
+    "image": "images/warehouse-spatial-medium-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-medium-111",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-100-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 100,
+    "question": "What color package is 3 position(s) left of the orange package?",
+    "answer": "teal",
+    "image": "images/warehouse-spatial-hard-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-100",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-101-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 101,
+    "question": "What color package is 3 position(s) left of the red package?",
+    "answer": "purple",
+    "image": "images/warehouse-spatial-hard-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-101",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-102-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 102,
+    "question": "What color package is 3 position(s) left of the purple package?",
+    "answer": "teal",
+    "image": "images/warehouse-spatial-hard-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-102",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-103-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 103,
+    "question": "What color package is 3 position(s) left of the blue package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-hard-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-103",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-104-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 104,
+    "question": "What color package is 3 position(s) left of the teal package?",
+    "answer": "red",
+    "image": "images/warehouse-spatial-hard-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-104",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-105-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 105,
+    "question": "What color package is 3 position(s) left of the orange package?",
+    "answer": "purple",
+    "image": "images/warehouse-spatial-hard-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-105",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-106-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 106,
+    "question": "What color package is 3 position(s) left of the green package?",
+    "answer": "purple",
+    "image": "images/warehouse-spatial-hard-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-106",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-107-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 107,
+    "question": "What color package is 3 position(s) left of the blue package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-hard-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-107",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-108-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 108,
+    "question": "What color package is 3 position(s) left of the purple package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-hard-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-108",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-109-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 109,
+    "question": "What color package is 3 position(s) left of the teal package?",
+    "answer": "red",
+    "image": "images/warehouse-spatial-hard-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-109",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-110-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 110,
+    "question": "What color package is 3 position(s) left of the orange package?",
+    "answer": "green",
+    "image": "images/warehouse-spatial-hard-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-110",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-spatial-hard-111-counterfactual",
+    "category": "spatial",
+    "difficulty": "hard",
+    "seed": 111,
+    "question": "What color package is 3 position(s) left of the teal package?",
+    "answer": "orange",
+    "image": "images/warehouse-spatial-hard-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-spatial-hard-111",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-100-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 100,
+    "question": "Which product has the most units in stock?",
+    "answer": "Sensors",
+    "image": "images/warehouse-chart-easy-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-100",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-101-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 101,
+    "question": "Which product has the most units in stock?",
+    "answer": "Valves",
+    "image": "images/warehouse-chart-easy-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-101",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-102-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 102,
+    "question": "Which product has the most units in stock?",
+    "answer": "Sensors",
+    "image": "images/warehouse-chart-easy-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-102",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-103-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 103,
+    "question": "Which product has the most units in stock?",
+    "answer": "Valves",
+    "image": "images/warehouse-chart-easy-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-103",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-104-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 104,
+    "question": "Which product has the most units in stock?",
+    "answer": "Valves",
+    "image": "images/warehouse-chart-easy-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-104",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-105-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 105,
+    "question": "Which product has the most units in stock?",
+    "answer": "Valves",
+    "image": "images/warehouse-chart-easy-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-105",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-106-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 106,
+    "question": "Which product has the most units in stock?",
+    "answer": "Cables",
+    "image": "images/warehouse-chart-easy-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-106",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-107-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 107,
+    "question": "Which product has the most units in stock?",
+    "answer": "Motors",
+    "image": "images/warehouse-chart-easy-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-107",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-108-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 108,
+    "question": "Which product has the most units in stock?",
+    "answer": "Motors",
+    "image": "images/warehouse-chart-easy-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-108",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-109-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 109,
+    "question": "Which product has the most units in stock?",
+    "answer": "Valves",
+    "image": "images/warehouse-chart-easy-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-109",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-110-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 110,
+    "question": "Which product has the most units in stock?",
+    "answer": "Sensors",
+    "image": "images/warehouse-chart-easy-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-110",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-easy-111-counterfactual",
+    "category": "chart",
+    "difficulty": "easy",
+    "seed": 111,
+    "question": "Which product has the most units in stock?",
+    "answer": "Sensors",
+    "image": "images/warehouse-chart-easy-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-easy-111",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-100-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 100,
+    "question": "How many units of Sensors minus Valves are in stock?",
+    "answer": "-15",
+    "image": "images/warehouse-chart-medium-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-100",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-101-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 101,
+    "question": "How many units of Sensors minus Valves are in stock?",
+    "answer": "20",
+    "image": "images/warehouse-chart-medium-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-102-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 102,
+    "question": "How many units of Relays minus Cables are in stock?",
+    "answer": "70",
+    "image": "images/warehouse-chart-medium-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-102",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-103-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 103,
+    "question": "How many units of Cables minus Motors are in stock?",
+    "answer": "75",
+    "image": "images/warehouse-chart-medium-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-103",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-104-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 104,
+    "question": "How many units of Valves minus Sensors are in stock?",
+    "answer": "-45",
+    "image": "images/warehouse-chart-medium-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-104",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-105-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 105,
+    "question": "How many units of Sensors minus Motors are in stock?",
+    "answer": "-5",
+    "image": "images/warehouse-chart-medium-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-105",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-106-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 106,
+    "question": "How many units of Cables minus Valves are in stock?",
+    "answer": "-45",
+    "image": "images/warehouse-chart-medium-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-106",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-107-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 107,
+    "question": "How many units of Relays minus Valves are in stock?",
+    "answer": "-5",
+    "image": "images/warehouse-chart-medium-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-107",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-108-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 108,
+    "question": "How many units of Sensors minus Cables are in stock?",
+    "answer": "20",
+    "image": "images/warehouse-chart-medium-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-108",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-109-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 109,
+    "question": "How many units of Sensors minus Relays are in stock?",
+    "answer": "-15",
+    "image": "images/warehouse-chart-medium-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-110-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 110,
+    "question": "How many units of Valves minus Relays are in stock?",
+    "answer": "-65",
+    "image": "images/warehouse-chart-medium-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-110",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-medium-111-counterfactual",
+    "category": "chart",
+    "difficulty": "medium",
+    "seed": 111,
+    "question": "How many units of Valves minus Sensors are in stock?",
+    "answer": "5",
+    "image": "images/warehouse-chart-medium-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-medium-111",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-100-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 100,
+    "question": "What is the total number of units of Sensors, Cables and Relays in stock?",
+    "answer": "80",
+    "image": "images/warehouse-chart-hard-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-100",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-101-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 101,
+    "question": "What is the total number of units of Motors, Sensors and Relays in stock?",
+    "answer": "200",
+    "image": "images/warehouse-chart-hard-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-102-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 102,
+    "question": "What is the total number of units of Sensors, Valves and Relays in stock?",
+    "answer": "185",
+    "image": "images/warehouse-chart-hard-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-103-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 103,
+    "question": "What is the total number of units of Motors, Sensors and Cables in stock?",
+    "answer": "130",
+    "image": "images/warehouse-chart-hard-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-104-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 104,
+    "question": "What is the total number of units of Motors, Sensors and Valves in stock?",
+    "answer": "150",
+    "image": "images/warehouse-chart-hard-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-104",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-105-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 105,
+    "question": "What is the total number of units of Sensors, Valves and Cables in stock?",
+    "answer": "145",
+    "image": "images/warehouse-chart-hard-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-105",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-106-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 106,
+    "question": "What is the total number of units of Motors, Valves and Cables in stock?",
+    "answer": "85",
+    "image": "images/warehouse-chart-hard-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-106",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-107-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 107,
+    "question": "What is the total number of units of Motors, Sensors and Valves in stock?",
+    "answer": "130",
+    "image": "images/warehouse-chart-hard-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-107",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-108-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 108,
+    "question": "What is the total number of units of Sensors, Valves and Relays in stock?",
+    "answer": "210",
+    "image": "images/warehouse-chart-hard-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-108",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-109-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 109,
+    "question": "What is the total number of units of Valves, Cables and Relays in stock?",
+    "answer": "260",
+    "image": "images/warehouse-chart-hard-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-109",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-110-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 110,
+    "question": "What is the total number of units of Sensors, Cables and Relays in stock?",
+    "answer": "145",
+    "image": "images/warehouse-chart-hard-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-110",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-chart-hard-111-counterfactual",
+    "category": "chart",
+    "difficulty": "hard",
+    "seed": 111,
+    "question": "What is the total number of units of Motors, Valves and Cables in stock?",
+    "answer": "120",
+    "image": "images/warehouse-chart-hard-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-chart-hard-111",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-100-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 100,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,2",
+    "image": "images/warehouse-grid-easy-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-100",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-101-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 101,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-easy-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-101",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-102-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 102,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-easy-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-103-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 103,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,2",
+    "image": "images/warehouse-grid-easy-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-103",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-104-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 104,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,3",
+    "image": "images/warehouse-grid-easy-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-104",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-105-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 105,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,3",
+    "image": "images/warehouse-grid-easy-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-105",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-106-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 106,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,2",
+    "image": "images/warehouse-grid-easy-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-106",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-107-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 107,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-easy-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-107",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-108-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 108,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-easy-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-108",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-109-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 109,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-easy-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-110-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 110,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-easy-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-110",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-easy-111-counterfactual",
+    "category": "grid",
+    "difficulty": "easy",
+    "seed": 111,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,3",
+    "image": "images/warehouse-grid-easy-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-easy-111",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-100-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 100,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,3",
+    "image": "images/warehouse-grid-medium-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-100",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-101-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 101,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,4",
+    "image": "images/warehouse-grid-medium-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-102-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 102,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,1",
+    "image": "images/warehouse-grid-medium-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-103-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 103,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,1",
+    "image": "images/warehouse-grid-medium-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-103",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-104-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 104,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,3",
+    "image": "images/warehouse-grid-medium-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-104",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-105-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 105,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,4",
+    "image": "images/warehouse-grid-medium-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-105",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-106-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 106,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "4,2",
+    "image": "images/warehouse-grid-medium-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-106",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-107-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 107,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,1",
+    "image": "images/warehouse-grid-medium-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-107",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-108-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 108,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "4,3",
+    "image": "images/warehouse-grid-medium-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-108",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-109-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 109,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,3",
+    "image": "images/warehouse-grid-medium-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-109",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-110-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 110,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,2",
+    "image": "images/warehouse-grid-medium-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-110",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-medium-111-counterfactual",
+    "category": "grid",
+    "difficulty": "medium",
+    "seed": 111,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,2",
+    "image": "images/warehouse-grid-medium-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-medium-111",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-100-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 100,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "4,3",
+    "image": "images/warehouse-grid-hard-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-100",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-101-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 101,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,1",
+    "image": "images/warehouse-grid-hard-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-101",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-102-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 102,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,4",
+    "image": "images/warehouse-grid-hard-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-103-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 103,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,2",
+    "image": "images/warehouse-grid-hard-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-104-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 104,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "1,5",
+    "image": "images/warehouse-grid-hard-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-104",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-105-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 105,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,2",
+    "image": "images/warehouse-grid-hard-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-105",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-106-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 106,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "4,1",
+    "image": "images/warehouse-grid-hard-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-106",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-107-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 107,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,3",
+    "image": "images/warehouse-grid-hard-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-107",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-108-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 108,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "3,4",
+    "image": "images/warehouse-grid-hard-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-108",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-109-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 109,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "2,4",
+    "image": "images/warehouse-grid-hard-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-109",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-110-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 110,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "4,2",
+    "image": "images/warehouse-grid-hard-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-110",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-grid-hard-111-counterfactual",
+    "category": "grid",
+    "difficulty": "hard",
+    "seed": 111,
+    "question": "Give the row,column of the red package in the storage rack.",
+    "answer": "5,1",
+    "image": "images/warehouse-grid-hard-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-grid-hard-111",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-100-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 100,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "orange",
+    "image": "images/warehouse-pattern-easy-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-100",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-101-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 101,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-easy-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-101",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-102-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 102,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-easy-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-103-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 103,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-easy-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-103",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-104-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 104,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "orange",
+    "image": "images/warehouse-pattern-easy-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-104",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-105-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 105,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-easy-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-105",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-106-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 106,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "orange",
+    "image": "images/warehouse-pattern-easy-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-106",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-107-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 107,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-easy-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-107",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-108-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 108,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-easy-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-108",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-109-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 109,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-easy-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-109",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-110-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 110,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-easy-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-110",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-easy-111-counterfactual",
+    "category": "pattern",
+    "difficulty": "easy",
+    "seed": 111,
+    "question": "The packaging sequence repeats every 3 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-easy-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-easy-111",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-100-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 100,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-medium-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-100",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-101-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 101,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-medium-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-101",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-102-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 102,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-medium-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-102",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-103-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 103,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "orange",
+    "image": "images/warehouse-pattern-medium-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-104-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 104,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-medium-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-104",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-105-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 105,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-medium-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-105",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-106-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 106,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-medium-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-106",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-107-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 107,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-medium-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-107",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-108-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 108,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-medium-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-108",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-109-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 109,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-medium-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-110-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 110,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-medium-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-110",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-medium-111-counterfactual",
+    "category": "pattern",
+    "difficulty": "medium",
+    "seed": 111,
+    "question": "The packaging sequence repeats every 4 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-medium-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-medium-111",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-100-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 100,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "red",
+    "image": "images/warehouse-pattern-hard-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-100",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-101-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 101,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-hard-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-101",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-102-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 102,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-hard-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-103-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 103,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-hard-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-103",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-104-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 104,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-hard-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-104",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-105-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 105,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-hard-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-105",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-106-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 106,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "orange",
+    "image": "images/warehouse-pattern-hard-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-106",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-107-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 107,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "purple",
+    "image": "images/warehouse-pattern-hard-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-107",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-108-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 108,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-hard-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-108",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-109-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 109,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "green",
+    "image": "images/warehouse-pattern-hard-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-109",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-110-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 110,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "blue",
+    "image": "images/warehouse-pattern-hard-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-110",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-pattern-hard-111-counterfactual",
+    "category": "pattern",
+    "difficulty": "hard",
+    "seed": 111,
+    "question": "The packaging sequence repeats every 5 positions. What color replaces the question mark?",
+    "answer": "orange",
+    "image": "images/warehouse-pattern-hard-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-pattern-hard-111",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-100-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 100,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "9",
+    "image": "images/warehouse-maze-expert-100-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-100",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-101-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 101,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "11",
+    "image": "images/warehouse-maze-expert-101-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-101",
+      "theme": 0
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-102-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 102,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "9",
+    "image": "images/warehouse-maze-expert-102-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-102",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-103-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 103,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "7",
+    "image": "images/warehouse-maze-expert-103-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-103",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-104-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 104,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "3",
+    "image": "images/warehouse-maze-expert-104-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-104",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-105-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 105,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "7",
+    "image": "images/warehouse-maze-expert-105-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-105",
+      "theme": 1
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-106-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 106,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "11",
+    "image": "images/warehouse-maze-expert-106-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-106",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-107-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 107,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "14",
+    "image": "images/warehouse-maze-expert-107-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-107",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-108-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 108,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "12",
+    "image": "images/warehouse-maze-expert-108-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-108",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-109-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 109,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "8",
+    "image": "images/warehouse-maze-expert-109-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-109",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-110-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 110,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "17",
+    "image": "images/warehouse-maze-expert-110-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-110",
+      "theme": 2
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "id": "warehouse-maze-expert-111-counterfactual",
+    "category": "maze",
+    "difficulty": "expert",
+    "seed": 111,
+    "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+    "answer": "13",
+    "image": "images/warehouse-maze-expert-111-counterfactual.png",
+    "metadata": {
+      "domain": "warehouse",
+      "pair_id": "warehouse-maze-expert-111",
+      "theme": 3
+    },
+    "variant": "counterfactual"
+  }
+]

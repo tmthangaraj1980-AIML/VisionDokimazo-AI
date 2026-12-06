@@ -1,0 +1,2 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+counting-easy-42,counting,easy,original,0,0,ok,,True,2.688,gemini:gemini-3.5-flash-lite,2026-12-04T01:39:44.048454+00:00,STOP,1

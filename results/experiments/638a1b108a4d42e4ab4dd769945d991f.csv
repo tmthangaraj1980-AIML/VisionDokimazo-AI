@@ -1,0 +1,2 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+warehouse-counting-easy-100,counting,easy,original,1,1,ok,,True,53.578,gemini:gemini-3.7-flash,2026-12-06T08:49:16.622466+00:00,STOP,1

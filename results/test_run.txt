@@ -1,0 +1,26 @@
+Test run recorded in the build sandbox (Python 3.13.18, Pillow 13.0.0, pytest 9.1.1).
+Command: python -m pytest -q
+Result (before the single-puzzle update): 251 passed, 1 skipped in about 34 s.
+The skipped test is tests/test_v7.py::test_api, which needs FastAPI installed; FastAPI could not be installed in that sandbox (no network).
+With a test-only FastAPI stub the API functions (health, catalog, task_image, factory) were called directly and passed; real HTTP routing, the server and the browser UI were NOT run there.
+Run 'python -m pytest -q' on your machine; with FastAPI installed nothing is skipped.
+No live model API calls were made in the build sandbox.
+On the author's Windows machine (Python 3.12, FastAPI installed): python -m pytest -q -> 252 passed, no skips; verify_dataset -> 384/384.
+Live model results (made by the author with a Gemini key) are separate and are in results/live/.
+
+Single-puzzle update (build sandbox, no FastAPI installed, no network):
+- python -m pytest -q -> 265 passed, 8 skipped (the 8 need FastAPI: test_api and 7 tests in tests/test_single.py that call the endpoint functions).
+- With the test-only FastAPI stub on PYTHONPATH -> 273 passed, 0 skipped. The stub calls the endpoint functions; real FastAPI routing was not run in the sandbox.
+- python -m scripts.verify_dataset -> 384/384 tasks decoded from pixels.
+- Browser test: real Chromium (Playwright) against the page served by a Starlette stand-in for FastAPI and a TEST-ONLY stand-in model (not Gemini). It checked create, stale warning, Test current puzzle, result table, CSV/JSON downloads, Step 5 auto-update and refresh. No real Gemini call was made in the sandbox.
+- Run 'python -m pytest -q' on your machine with FastAPI installed; nothing should be skipped.
+
+Three-module redesign (build sandbox; no FastAPI installable, no network):
+- python -m pytest -q -> 265 passed, 8 skipped (the 8 need FastAPI). With the test-only FastAPI stub -> 273 passed.
+- python -m scripts.verify_dataset -> 384/384.
+- Browser acceptance test: real Chromium (Playwright), 38 checks, 0 failures: tab switching (only one module visible), branding, Dataset Explorer filters and Previous/Next, Chart/Hard/142 generate, PASS badges, stale warning, single-puzzle test, CSV and JSON export, batch run with live counters, history auto-refresh, single and batch results kept apart.
+- The browser test used a TEST-ONLY stand-in model ("test-standin", always answers 155) and a Starlette stand-in for FastAPI. No real Gemini call was made in the sandbox, so no model numbers from that test are results.
+
+Final package (build sandbox): genuine raw CSVs and reports restored into results/live from the author's earlier archive (no new model calls). pytest 265 passed + 8 skipped (273 passed with the FastAPI stand-in); verify_dataset 384/384; browser check of the Benchmark tab showed the saved gemini-3.5-flash-lite run (84%, 27/32) and gemini-3.8-flash partial run. No live Gemini call was made in the sandbox.
+
+After the final reviews (sandbox): evidence pair statistics now keyed by (model, id) with a new test; docs and baseline wording updated. pytest 266 passed + 8 skipped (274 passed with the FastAPI stand-in); verify_dataset 384/384.

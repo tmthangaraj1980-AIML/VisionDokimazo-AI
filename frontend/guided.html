@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VisionDokimazo AI - Warehouse Visual Intelligence &amp; AI Evaluation Platform</title>
+<style>
+:root{--navy:#0b1f3a;--navy2:#14335c;--em:#0e9f6e;--em2:#0b7d57;--ink:#12243a;--mut:#5d6d7e;--bg:#f1f4f7;--card:#fff;--line:#dde4ea;--ok:#12844f;--bad:#c0392b;--warn:#9a6500}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:18px 26px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header h1{margin:0;font-size:26px}header .sub1{color:#bfe9d8;font-weight:600;margin:2px 0 0}header .tag1{color:#a9bdd3;font-style:italic;margin:2px 0 0}
+.build{background:var(--em);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:20px;white-space:nowrap}
+.hero{background:#fff;border-bottom:1px solid var(--line);padding:16px 26px}.hero h2{margin:0 0 4px;font-size:22px;color:var(--navy)}.hero p{margin:0;color:var(--mut)}
+.shell{display:grid;grid-template-columns:270px 1fr;gap:20px;max-width:1400px;margin:0 auto;padding:20px}
+.side{display:flex;flex-direction:column;gap:10px}
+.tab{display:block;width:100%;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;font:inherit}
+.tab b{display:block;font-size:16px}.tab span{font-size:13px;color:var(--mut)}
+.tab:hover{border-color:var(--em)}.tab.on{background:var(--em);border-color:var(--em);color:#fff}.tab.on span{color:#e5fff4}
+.glance{background:#e9f7f1;border:1px solid #cfeadd;border-radius:12px;padding:14px;font-size:14px;margin-top:6px}.glance b{display:block;margin-bottom:6px;color:var(--navy)}.glance div{padding:2px 0}.glance div::before{content:"\2714  ";color:var(--ok);font-weight:700}
+main{min-width:0}.panel{display:none}.panel.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 16px}
+h3{margin:0 0 8px;font-size:18px;color:var(--navy)}h4{margin:14px 0 6px;font-size:16px;color:var(--navy)}
+.stages{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.stage{flex:1;min-width:120px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--mut);display:flex;align-items:center;gap:8px}
+.stage i{font-style:normal;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e4eaf0;color:#51606c;font-size:13px}
+.stage.done{color:var(--ok);border-color:#bfe3cf;background:#f1fbf6}.stage.done i{background:var(--em);color:#fff}
+.opts{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}.opts label.l{font-size:13px;color:var(--mut);display:block;margin-bottom:2px}
+select,input[type=number]{padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:#fff;color:var(--ink)}
+button.go{background:var(--em);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:16px;font-weight:700;cursor:pointer}button.go:hover{background:var(--em2)}
+button.go:disabled{opacity:.45;cursor:not-allowed}button.alt{background:#fff;color:var(--em2);border:2px solid var(--em);border-radius:10px;padding:9px 16px;font-size:15px;font-weight:600;cursor:pointer}button.alt:disabled{opacity:.45;cursor:not-allowed}
+.dl{display:inline-block;padding:9px 16px;border:2px solid var(--em);border-radius:10px;text-decoration:none;font-weight:600;color:var(--em2);background:#fff;margin:4px 6px 4px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.side2{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.side2 .hd{font-weight:700;padding:6px 12px;border-radius:8px;margin-bottom:8px;display:inline-block}.hd.o{background:#e3eefc;color:#1c4f8f}.hd.t{background:#fdeede;color:#9a5a0a}
+.side2 img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
+.qa{margin-top:8px}.qa .q{font-weight:600}.ans{display:inline-block;background:#e8f6ee;border:1px solid #b9e0c7;padding:3px 12px;border-radius:8px;font-weight:800;font-size:20px;margin:6px 0}
+.badge{display:inline-block;padding:4px 12px;border-radius:20px;font-weight:700;font-size:14px}.badge.pass{background:#e8f6ee;color:var(--ok)}.badge.fail{background:#fdecea;color:var(--bad)}
+.checks{list-style:none;padding:0;margin:8px 0}.checks li{padding:7px 12px;border-radius:8px;margin:5px 0;background:#f6f9fb;border:1px solid var(--line)}
+.checks li.ok::before{content:"\2714  ";color:var(--ok);font-weight:700}.checks li.bad::before{content:"\2716  ";color:var(--bad);font-weight:700}
+.note{font-size:14px;color:var(--mut)}.hide{display:none!important}.dim{opacity:.55}
+.stalebar{display:none;background:#fff4dd;border:1px solid #f0c36d;border-radius:8px;padding:10px 14px;margin:0 0 14px;font-size:15px}
+.sendinfo{background:#e8f1fb;border:1px solid #c6dbf2;border-radius:10px;padding:9px 14px;font-size:14px;color:#1c4f8f}
+table.rt{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}table.rt th,table.rt td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.rt th{background:#e9f7f1}table.rt img{max-width:220px;border:1px solid var(--line);border-radius:6px}
+.rc{display:inline-block;padding:3px 12px;border-radius:20px;font-weight:700}.rc.ok{background:#e8f6ee;color:var(--ok)}.rc.no{background:#fdecea;color:var(--bad)}.rc.wait{background:#eef2f5;color:#51606c}.rc.api{background:#fff4dd;color:var(--warn)}
+.sumbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;background:#f1fbf6;border:1px solid #cfeadd;border-radius:10px;padding:12px 14px;margin:10px 0}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}.kpi{flex:1;min-width:130px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}.kpi b{display:block;font-size:24px;color:var(--navy)}.kpi span{font-size:13px;color:var(--mut)}
+.mcard{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:#fbfdfe}.mcard h3{margin:0 0 4px}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:20px;margin-left:8px;background:#e8f6ee;color:var(--ok)}.tag.part{background:#fff4dd;color:var(--warn)}.tag.bad{background:#fdecea;color:var(--bad)}.tag.hist{background:#e8eef3;color:#41576a}
+.row{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:15px}.row .nm{width:90px;text-transform:capitalize}.bar{flex:1;height:16px;background:#e9eff3;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%}.row .v{width:240px;text-align:right;color:var(--mut);font-size:14px}
+.hi{background:var(--ok)}.mid{background:#e0a100}.lo{background:var(--bad)}
+.small-run{display:flex;gap:10px;flex-wrap:wrap;align-items:center;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0;background:#fff;font-size:14px}
+.vtab{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.vtab button{padding:7px 14px;font-size:14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-weight:600}.vtab button.on{background:var(--em);color:#fff;border-color:var(--em)}
+table.req{width:100%;border-collapse:collapse;font-size:14.5px}table.req th{text-align:left;background:#eef3f7;padding:8px;border-bottom:2px solid var(--line)}table.req td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.good{color:var(--ok);font-weight:700}
+.files{list-style:none;padding:0;margin:8px 0}.files li{padding:8px 12px;border:1px solid var(--line);border-radius:8px;margin:6px 0;background:#fbfdfe;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+a{color:var(--em2)}progress{width:100%;height:14px}details summary{cursor:pointer;font-weight:600}
+.mono{font-family:Consolas,monospace;font-size:13px}
+@media(max-width:900px){.shell{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap}.tab{flex:1;min-width:200px}.glance{display:none}.pair{grid-template-columns:1fr}}
+</style></head><body>
+<header><div><h1>VisionDokimazo AI</h1><p class="sub1">Warehouse Visual Intelligence &amp; AI Evaluation Platform</p><p class="tag1">Test Everything. Retain the Truth.</p></div></header>
+<div class="hero"><h2>Can AI Really Understand What It Sees?</h2><p>Generate visual challenges. Verify the truth independently. Test multimodal AI. Discover where visual intelligence fails.</p></div>
+<div class="shell">
+<nav class="side" role="tablist" aria-label="Modules">
+ <button class="tab on" role="tab" data-tab="factory" id="tab-factory" aria-selected="true"><b>1. Puzzle Factory</b><span>Create, validate and test a puzzle</span></button>
+ <button class="tab" role="tab" data-tab="explorer" id="tab-explorer" aria-selected="false"><b>2. Dataset Explorer</b><span>Browse the 384 shipped puzzles</span></button>
+ <button class="tab" role="tab" data-tab="lab" id="tab-lab" aria-selected="false"><b>3. AI Benchmark Laboratory</b><span>Run and compare multi-puzzle tests</span></button>
+ <div class="glance"><b>Project at a glance</b><div>Puzzle generation</div><div>Independent validation</div><div>Counterfactual twins</div><div>AI model testing</div><div>Benchmark and history</div></div>
+</nav>
+<main>
+
+<!-- ======================= MODULE 1: PUZZLE FACTORY ======================= -->
+<section class="panel on" id="p-factory" role="tabpanel" aria-labelledby="tab-factory">
+ <div class="stages"><div class="stage" id="st1"><i>1</i>Create</div><div class="stage" id="st2"><i>2</i>Validate</div><div class="stage" id="st3"><i>3</i>Test AI</div><div class="stage" id="st4"><i>4</i>Compare</div><div class="stage" id="st5"><i>5</i>Download</div></div>
+ <div class="card">
+  <div class="opts">
+   <div><label class="l">Puzzle type</label><select id="cat"><option>counting</option><option>spatial</option><option selected>chart</option><option>grid</option><option>pattern</option><option>maze</option></select></div>
+   <div><label class="l">Difficulty</label><select id="lvl"><option>easy</option><option>medium</option><option selected>hard</option></select></div>
+   <div><label class="l">Seed (same seed = same puzzle)</label><input id="seed" type="number" value="142" min="0" max="1000000"></div>
+   <button class="go" id="go">Generate puzzle</button>
+  </div>
+  <p class="note" id="err" style="color:var(--bad)"></p>
+  <p class="note" id="curcap">Press <b>Generate puzzle</b>. Creating a puzzle and checking it takes a few seconds.</p>
+ </div>
+ <div id="fresult" class="hide">
+  <div class="stalebar"></div>
+  <div class="pair">
+   <div class="side2"><span class="hd o">Original</span><img id="im1" alt="original puzzle"><div class="qa"><div class="q" id="q1"></div>Independently verified answer: <span class="ans" id="a1"></span><br><span class="badge" id="b1"></span></div></div>
+   <div class="side2"><span class="hd t">Counterfactual (twin)</span><img id="im2" alt="counterfactual puzzle"><div class="qa"><div class="q" id="q2"></div>Independently verified answer: <span class="ans" id="a2"></span><br><span class="badge" id="b2"></span></div></div>
+  </div>
+  <details class="card" style="margin-top:12px"><summary>Independent validation details</summary>
+   <p class="note">A separate checker reads only the pixels and the question. It never sees the stored answer. It rebuilds the picture and must match it, then we try to cheat it.</p>
+   <div id="verdict" class="badge"></div><ul class="checks" id="checks"></ul></details>
+  <div class="card">
+   <h3>Test this puzzle with an AI model</h3>
+   <div class="opts"><div><label class="l">AI model</label><select id="smmodel"><option>loading...</option></select></div>
+    <div class="sendinfo">Sends only: <b>image + question</b>. The expected answer is never sent.</div>
+    <button class="go" id="smgo" disabled>Test Current Puzzle</button></div>
+   <p class="note">Before sending, the server rebuilds the puzzle, checks its pictures are byte-for-byte the ones on your screen (SHA-256) and re-runs the independent validation. If validation fails, no AI test starts. A wrong model answer is a result, not a failure of this project.</p>
+   <p class="note" id="smmsg"></p>
+   <div id="smres" class="hide"></div>
+  </div>
+ </div>
+ <details class="card"><summary>Previous single-puzzle tests on this computer</summary><div id="singlehist"><p class="note">Loading...</p></div></details>
+</section>
+
+<!-- ======================= MODULE 2: DATASET EXPLORER ======================= -->
+<section class="panel" id="p-explorer" role="tabpanel" aria-labelledby="tab-explorer">
+ <div class="card">
+  <h3>Dataset Explorer: the shipped puzzles</h3>
+  <p class="note" style="font-size:15px">These puzzles were generated once and shipped with the project (seed 100). They are the puzzles the batch benchmark uses. <b>They are not the puzzle you made in Puzzle Factory.</b></p>
+  <div class="kpis" id="exkpi"></div>
+ </div>
+ <div class="card">
+  <div class="vtab" id="vfam"></div><div class="vtab" id="vlvl"></div>
+  <div class="pair">
+   <div class="side2"><span class="hd o">Original</span><img id="vi1" alt="original"><div class="qa">Verified answer: <span class="ans" id="va1"></span></div></div>
+   <div class="side2"><span class="hd t">Counterfactual (twin)</span><img id="vi2" alt="twin"><div class="qa">Verified answer: <span class="ans" id="va2"></span></div></div>
+  </div>
+  <div class="qa" style="margin-top:10px"><div class="q" id="vq" style="font-size:18px"></div>
+   <p style="margin:10px 0"><button class="alt" id="vprev">&larr; Previous</button> <button class="alt" id="vnext">Next &rarr;</button> <span class="note" id="vcount"></span></p>
+   <p class="note" id="vdiff"></p><p class="note" id="vid"></p></div>
+ </div>
+ <div class="card"><h3>Dataset validation evidence</h3>
+  <p class="note">Every one of the shipped tasks was decoded from its pixels by the independent checker and compared with the stored answer. Read from the project files, not typed in.</p>
+  <div class="kpis" id="evkpi"></div><div id="evtable"></div>
+  <p class="note">Re-run it yourself: <span class="mono">python -m scripts.verify_dataset</span> and <span class="mono">python -m pytest -q</span>.</p></div>
+ <details class="card"><summary>Advanced Evidence (technical files)</summary>
+  <ul class="files" id="evfiles"></ul>
+  <h4>Does it meet the hackathon requirements?</h4>
+  <table class="req"><tr><th>The challenge asks for</th><th>What we built</th></tr>
+  <tr><td>A pipeline that generates synthetic images, questions and answers</td><td>Seeded generator, 6 puzzle families. <span id="rq1" class="good"></span></td></tr>
+  <tr><td>Answers that are independently verified</td><td>A checker that sees only pixels and the question, then rebuilds the picture. <span id="rq2" class="good"></span></td></tr>
+  <tr><td>Meaningful variation</td><td>6 families, difficulty levels, 4 background themes, distractors, 3 chart operations, an answer-changing twin for every task.</td></tr>
+  <tr><td>Real multimodal models evaluated</td><td>Live Gemini runs, accuracy per family, chance baselines, twin-pair score, errors counted honestly (AI Benchmark Laboratory).</td></tr>
+  <tr><td>Working, repeatable implementation</td><td>Same seed gives the same puzzle; manifest with pixel hashes; automated tests; Docker file. <span id="rq5" class="good"></span></td></tr></table>
+  <p class="note">Honest limits: fixed puzzle grammar, a renderer shared by generator and checker, not general OCR; small live samples are hints, not proof.</p>
+ </details>
+</section>
+
+<!-- ======================= MODULE 3: AI BENCHMARK LABORATORY ======================= -->
+<section class="panel" id="p-lab" role="tabpanel" aria-labelledby="tab-lab">
+ <div class="card">
+  <h3>Run a batch benchmark</h3>
+  <p class="note" id="lvstatus">Checking available models...</p>
+  <div class="opts">
+   <div><label class="l">AI model</label><select id="lvmodel"><option>loading...</option></select></div>
+   <div><label class="l">Benchmark size</label><select id="lvsize"><option value="1">Quick: 16 puzzles</option><option value="2">Medium: 32 puzzles</option><option value="3">Larger: 48 puzzles</option></select></div>
+   <div><label class="l">Twin pictures</label><label style="font-size:15px"><input type="checkbox" id="lvtwins" checked> include the twins</label></div>
+  </div>
+  <p class="note" id="lvcalls"></p>
+  <button class="go" id="lvstart" disabled>Start benchmark</button>
+  <button class="alt" id="lvstop" disabled>Pause / Stop</button>
+  <button class="alt" id="lvresume" disabled>Resume</button>
+  <p class="note" id="lvmsg"></p>
+  <p id="lvhint" class="stalebar"></p>
+  <progress id="lvprog" value="0" max="1" class="hide"></progress>
+  <div class="kpis hide" id="lvcnt"></div>
+  <p class="note">Real requests go to Google. Free-tier quotas can stop a run (HTTP 429); then pick another model or Resume later. "Pause / Stop" keeps the run so it can be resumed. A daily call budget protects your quota.</p>
+ </div>
+ <div class="card hide" id="lvcard"><h3>Current / last benchmark run</h3><div id="lvres"></div><p id="lvcsv" class="hide"></p></div>
+ <div class="card"><h3>Saved benchmark history</h3>
+  <p class="note">Batch benchmark results only. Single-puzzle tests are kept separately in Puzzle Factory, so they are never mixed into these accuracies. Statuses: Complete, Partial, Failed, Historical (saved evidence from an earlier session).</p>
+  <button class="alt" id="load">Refresh history</button> <span class="note" id="resstamp"></span>
+  <div id="res"></div>
+  <p class="note">Each bar is the share of correct answers among valid answers. Grey text shows the majority-answer baseline (computed on the same shipped tasks, so it is a floor to beat, not a held-out chance level) and, in brackets, valid answers / questions asked. Small samples are hints, not proof. Provider errors are counted separately and never as wrong answers.</p>
+ </div>
+</section>
+</main></div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=t=>String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const lvName=m=>(m||'').replace('gemini:','');
+const pct=(c,v)=>v?Math.round(100*c/v)+'% ('+c+'/'+v+')':'n/a';
+async function lvApi(u,o){const r=await fetch(u,o);const j=await r.json();if(!r.ok)throw new Error(typeof j.detail==='string'?j.detail:(j.detail&&j.detail.message)||JSON.stringify(j.detail));return j}
+/* ---------- tabs ---------- */
+const TABS=['factory','explorer','lab'];
+function showTab(t){
+ if(!TABS.includes(t))t='factory';
+ TABS.forEach(x=>{$('p-'+x).classList.toggle('on',x===t);const b=$('tab-'+x);b.classList.toggle('on',x===t);b.setAttribute('aria-selected',x===t?'true':'false')});
+ if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);
+ if(t==='lab'){lvPoll(true);loadScores()}
+ if(t==='explorer'&&!V.ready)vInit()}
+TABS.forEach(t=>$('tab-'+t).onclick=()=>showTab(t));
+window.addEventListener('hashchange',()=>showTab(location.hash.slice(1)));
+/* ---------- MODULE 1: puzzle factory ---------- */
+let CUR=null;
+const levels={maze:['expert'],def:['easy','medium','hard']};
+$('cat').addEventListener('change',()=>{const l=$('cat').value==='maze'?levels.maze:levels.def;$('lvl').innerHTML=l.map(x=>'<option>'+x+'</option>').join('');staleCheck()});
+['lvl','seed'].forEach(id=>{$(id).addEventListener('change',staleCheck);$(id).addEventListener('input',staleCheck)});
+function stage(n,on){$('st'+n).classList.toggle('done',!!on)}
+function isStale(){return !!CUR&&($('cat').value!==CUR.category||$('lvl').value!==CUR.difficulty||+$('seed').value!==CUR.seed)}
+function staleCheck(){
+ const st=isStale();
+ document.querySelectorAll('#fresult .stalebar').forEach(b=>{b.style.display=st?'block':'none';
+  if(st)b.innerHTML='<b>Warning: the puzzle shown is the one created earlier</b> ('+CUR.category+' / '+CUR.difficulty+' / seed '+CUR.seed+'), not the settings now selected ('+$('cat').value+' / '+$('lvl').value+' / seed '+(+$('seed').value)+'). Press <b>Generate puzzle</b> to make the new one. Testing is switched off until then.'});
+ $('fresult').classList.toggle('dim',st);smButton()}
+function li(ok,t){return '<li class="'+(ok?'ok':'bad')+'">'+t+'</li>'}
+function badge(el,ok){el.className='badge '+(ok?'pass':'fail');el.textContent=ok?'Validation: PASS':'Validation: FAIL'}
+$('go').onclick=async()=>{
+ $('err').textContent='';$('go').disabled=true;$('go').textContent='Working...';
+ try{
+  const r=await fetch('/api/factory',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({category:$('cat').value,difficulty:$('lvl').value,seed:+$('seed').value})});
+  const d=await r.json();if(!r.ok)throw new Error(d.detail||'Request failed');
+  $('im1').src='data:image/png;base64,'+d.image;$('im2').src='data:image/png;base64,'+d.counterfactual.image;
+  $('q1').textContent=d.question;$('q2').textContent=d.question;$('a1').textContent=d.answer;$('a2').textContent=d.counterfactual.answer;
+  const allOk=d.valid&&d.counterfactual.valid&&d.wrong_answer_rejected&&d.wrong_question_rejected&&d.blank_rejected;
+  badge($('b1'),d.valid);badge($('b2'),d.counterfactual.valid);
+  $('verdict').className='badge '+(allOk?'pass':'fail');$('verdict').textContent=allOk?'VERIFIED: the answers are independently confirmed from the pixels.':'NOT VERIFIED: see the checks below.';
+  $('checks').innerHTML=li(d.valid,'Original picture: checker rebuilt it and got the same answer')+li(d.counterfactual.valid,'Twin picture: checker also confirmed its different answer')+li(d.wrong_answer_rejected,'A deliberately wrong answer was rejected')+li(d.wrong_question_rejected,'An unrelated question was rejected')+li(d.blank_rejected,'A blank picture was rejected');
+  CUR={category:d.category,difficulty:d.difficulty,seed:d.seed,sha1:d.image_sha256,sha2:d.counterfactual.image_sha256,question:d.question,a1:d.answer,a2:d.counterfactual.answer,im1:$('im1').src,im2:$('im2').src};
+  /* a new puzzle clears the previous AI experiment */
+  $('smres').classList.add('hide');$('smres').innerHTML='';$('smmsg').textContent='';SM.run='';
+  $('curcap').innerHTML='Showing: <b>'+CUR.category+' / '+CUR.difficulty+' / seed '+CUR.seed+'</b>. Question, answers and pictures below belong to exactly this puzzle.';
+  $('fresult').classList.remove('hide');stage(1,true);stage(2,allOk);stage(3,false);stage(4,false);stage(5,false);staleCheck();
+ }catch(e){$('err').textContent='Something went wrong: '+e.message}
+ $('go').disabled=false;$('go').textContent='Generate puzzle'};
+const SM={run:'',running:false,key:''};
+function smButton(){$('smgo').disabled=!CUR||isStale()||SM.running||!$('smmodel').value.startsWith('gemini')}
+async function smInit(){
+ try{const g=await lvApi('/api/gateway/models');g.models=g.models.filter(m=>m.id!=='gemini:gemini-2.5-flash-lite');const sel=$('smmodel');
+  if(g.models.length){sel.innerHTML=g.models.map(m=>'<option value="'+m.id+'">'+lvName(m.id)+'</option>').join('');const pref=g.models.find(m=>/flash-lite/.test(m.id));if(pref)sel.value=pref.id}
+  else sel.innerHTML='<option>no model available (add GEMINI_API_KEY to .env)</option>'}catch(e){$('smmodel').innerHTML='<option>could not load models</option>'}
+ smButton()}
+$('smmodel').onchange=smButton;
+function smVerdict(r){
+ if(!r)return '<span class="rc wait">waiting...</span>';
+ if(r.status!=='ok')return '<span class="rc api">API Error: not counted as a wrong answer</span>';
+ return String(r.correct).toLowerCase()==='true'?'<span class="rc ok">Correct</span>':'<span class="rc no">Incorrect</span>'}
+function smRender(j,rows){
+ const mine=rows.filter(r=>r.experiment_id===j.run_id);
+ const o=mine.find(r=>r.variant==='original'),t=mine.find(r=>r.variant==='counterfactual');
+ const cell=f=>'<td>'+f(o)+'</td><td>'+f(t)+'</td>';
+ let h='<table class="rt"><tr><th>Details</th><th>Original</th><th>Counterfactual (twin)</th></tr>'
+ +'<tr><td>Image sent</td><td><img src="'+CUR.im1+'" alt="original"><br><small title="'+CUR.sha1+'">SHA-256 '+CUR.sha1.slice(0,16)+'... (matches the server file)</small></td><td><img src="'+CUR.im2+'" alt="twin"><br><small title="'+CUR.sha2+'">SHA-256 '+CUR.sha2.slice(0,16)+'... (matches the server file)</small></td></tr>'
+ +'<tr><td>Question sent</td><td colspan="2">'+esc(CUR.question)+' (same for both)</td></tr>'
+ +'<tr><td>Expected answer (independently verified)</td><td><b>'+esc(CUR.a1)+'</b></td><td><b>'+esc(CUR.a2)+'</b></td></tr>'
+ +'<tr><td>Independent validation</td><td><span class="rc ok">PASS</span></td><td><span class="rc ok">PASS</span></td></tr>'
+ +'<tr><td>AI model</td>'+cell(r=>esc(lvName(r?r.model:$('smmodel').value)))+'</tr>'
+ +'<tr><td>Actual AI response</td>'+cell(r=>r?(r.response?'<b>'+esc(r.response)+'</b>':'<i>(no reply)</i>'):'<i>waiting...</i>')+'</tr>'
+ +'<tr><td>Result</td>'+cell(smVerdict)+'</tr>'
+ +'<tr><td>Response time</td>'+cell(r=>r?esc(r.latency)+' s':'')+'</tr>'
+ +'<tr><td>API status</td>'+cell(r=>r?esc(r.status)+(r.error?' ('+esc(r.error)+')':''):'')+'</tr></table>';
+ const valid=[o,t].filter(r=>r&&r.status==='ok'),right=valid.filter(r=>String(r.correct).toLowerCase()==='true');
+ h+='<div class="sumbar"><b>Single puzzle accuracy: '+(valid.length?Math.round(100*right.length/valid.length)+'% ('+right.length+'/'+valid.length+')':'n/a')+'</b><span>Both answers correct? <b>'+(valid.length===2?(right.length===2?'Yes':'No'):'n/a')+'</b></span><span>State: '+esc(j.state.replace(/_/g,' '))+'</span></div>'
+  +'<p class="note">One puzzle pair, not a benchmark. '+(j.error?esc(j.error)+'. ':'')+'API problems (quota, network, empty reply) are shown separately and are never counted as visual-reasoning mistakes. Only the image and the question were sent.</p>';
+ if(j.run_id)h+='<a class="dl" href="/api/history/'+j.run_id+'">Download Current CSV</a><a class="dl" href="/api/history/'+j.run_id+'/json">Download Current JSON</a><p class="note">Saved on this computer: results/experiments/'+j.run_id+'.csv. The exact pictures and the task record are in results/single/'+esc(SM.key)+'/. This CSV contains only this experiment.</p>';
+ $('smres').innerHTML=h;$('smres').classList.remove('hide')}
+async function smPoll(){
+ try{const j=await lvApi('/api/benchmark/status');const rows=await lvApi('/api/results');
+  if(j.run_id!==SM.run)return;
+  smRender(j,rows);
+  if(j.state==='running'){setTimeout(smPoll,1500)}
+  else{SM.running=false;smButton();stage(3,true);stage(4,true);stage(5,true);loadScores();lvPoll(true)}}
+ catch(e){$('smmsg').textContent=e.message;SM.running=false;smButton()}}
+$('smgo').onclick=async()=>{
+ if(!CUR||isStale())return;
+ if(!confirm('Send 2 real requests (original and twin) to Google using the key in your .env file?'))return;
+ $('smmsg').textContent='Checking the picture hash and the independent validation...';SM.running=true;smButton();$('smres').classList.add('hide');
+ try{const j=await lvApi('/api/single/test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({category:CUR.category,difficulty:CUR.difficulty,seed:CUR.seed,model:$('smmodel').value,original_sha256:CUR.sha1,counterfactual_sha256:CUR.sha2})});
+  SM.run=j.run_id;SM.key=(j.single&&j.single.key)||'';$('smmsg').textContent='Hash check and validation passed. Asking the model...';smPoll()}
+ catch(e){$('smmsg').textContent=e.message;SM.running=false;smButton()}};
+/* ---------- MODULE 2: dataset explorer ---------- */
+const DIFF={counting:'8, 12 or 16 packages and 4, 5 or 6 colours',spatial:'4, 5 or 6 shelf slots; the target is 1, 2 or 3 places away',chart:'three question types: tallest bar, difference of two bars, total of three bars',grid:'3x3, 4x4 or 5x5 rack with 2, 4 or 6 distractors',pattern:'repeat length 3, 4 or 5 and 4, 5 or 6 colours',maze:'7x7 grid with different wall layouts; the route is at least 6 moves'};
+const V={all:null,fam:'counting',lvl:'easy',i:0,ready:false};
+async function vInit(){
+ V.ready=true;
+ try{
+  const [c,e]=await Promise.all([lvApi('/api/catalog'),lvApi('/api/evidence')]);V.all=c;
+  const fams=['counting','spatial','chart','grid','pattern','maze'];
+  $('vfam').innerHTML=fams.map(f=>'<button data-f="'+f+'">'+f+'</button>').join('');
+  $('vfam').onclick=ev=>{if(ev.target.dataset.f){V.fam=ev.target.dataset.f;V.lvl=V.fam==='maze'?'expert':'easy';V.i=0;vShow()}};
+  $('vlvl').onclick=ev=>{if(ev.target.dataset.l){V.lvl=ev.target.dataset.l;V.i=0;vShow()}};
+  $('vnext').onclick=()=>{V.i++;vShow()};$('vprev').onclick=()=>{V.i--;vShow()};
+  vShow();vEvidence(e)
+ }catch(err){$('vq').textContent='Could not load the dataset: '+err.message;V.ready=false}}
+function vShow(){
+ [...$('vfam').children].forEach(b=>b.classList.toggle('on',b.dataset.f===V.fam));
+ const lv=V.fam==='maze'?['expert']:['easy','medium','hard'];
+ $('vlvl').innerHTML=lv.map(l=>'<button data-l="'+l+'" class="'+(l===V.lvl?'on':'')+'">'+l+'</button>').join('');
+ const list=V.all.originals.filter(t=>t.category===V.fam&&t.difficulty===V.lvl);if(!list.length)return;
+ V.i=((V.i%list.length)+list.length)%list.length;
+ const t=list[V.i];const tw=V.all.variants.find(x=>x.id===t.id+'-counterfactual');
+ $('vi1').src='/api/task-image/'+t.id;$('vi2').src='/api/task-image/'+t.id+'-counterfactual';
+ $('vq').textContent=t.question;$('va1').textContent=t.answer;$('va2').textContent=tw?tw.answer:'';
+ $('vcount').textContent='Puzzle '+(V.i+1)+' of '+list.length+' in '+V.fam+' / '+V.lvl+' ('+list.length+' originals + '+list.length+' twins)';
+ $('vid').textContent='Shipped puzzle id: '+t.id;
+ $('vdiff').textContent='What changes with difficulty: '+DIFF[V.fam]+'.'}
+function vEvidence(e){
+ const v=e.validation||{},nc=v.negative_controls||{},m=e.manifest||{};
+ $('exkpi').innerHTML=[[m.originals||192,'original puzzles'],[m.counterfactuals||192,'counterfactual twins'],[6,'reasoning categories'],[Object.keys(e.levels||{}).length,'category / difficulty groups']].map(x=>'<div class="kpi"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
+ if(nc.total){
+  $('rq1').textContent=m.originals+' originals + '+m.counterfactuals+' twins generated (seed '+m.seed+').';
+  $('rq2').textContent=nc.decoded_matches_reference+'/'+nc.total+' tasks verified.';
+  $('rq5').textContent='Generator version '+m.generator_version+'.';
+  $('evkpi').innerHTML=[[m.originals+' + '+m.counterfactuals,'tasks and twins'],[nc.decoded_matches_reference+' / '+nc.total,'answers confirmed from pixels'],[(v.counterfactual_answer_changed||0)+' / '+m.counterfactuals,'twins change the answer'],[Object.keys(e.levels).length+' groups','family and difficulty']].map(x=>'<div class="kpi"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
+  const rows=[['Decoded from pixels equals the stored answer',nc.decoded_matches_reference],['A wrong answer is rejected',nc.wrong_answer_rejected],['A question from another family is rejected',nc.wrong_question_rejected],['A blank picture is rejected',nc.blank_rejected],['One flipped pixel is rejected',nc.one_pixel_flip_rejected],['A swapped background-theme pixel is rejected',nc.theme_pixel_swap_rejected]];
+  $('evtable').innerHTML='<table class="req"><tr><th>Check</th><th>Passed</th></tr>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td class="good">'+r[1]+' / '+nc.total+'</td></tr>').join('')+'</table>'}
+ let f='';(e.docs||[]).forEach(n=>f+='<li><span>'+({'VALIDATION_REPORT.md':'Validation report (the independent checks)','manifest.json':'Manifest (seed, versions, pixel hash of every task)','warehouse_validation.json':'Validation results (JSON)','README.md':'README'}[n]||n)+'</span><a href="/api/file/docs/'+n+'">download</a></li>');
+ f+='<li><span>All shipped puzzles with their verified answers (JSON)</span><a href="/api/export/tasks">download</a></li><li><span>All twin puzzles (JSON)</span><a href="/api/export/variants">download</a></li>';
+ $('evfiles').innerHTML=f}
+/* ---------- MODULE 3: benchmark laboratory ---------- */
+const lv={timer:null,model:'',was:false};
+function lvCalls(){const n=16*(+$('lvsize').value)*($('lvtwins').checked?2:1);$('lvcalls').textContent='About '+n+' model calls, roughly '+Math.ceil(n*7/60)+' minutes (6 seconds between calls).'}
+$('lvmodel').onchange=()=>lvPoll(true);$('lvsize').onchange=lvCalls;$('lvtwins').onchange=lvCalls;lvCalls();
+async function lvInit(){
+ try{
+  const g=await lvApi('/api/gateway/models');g.models=g.models.filter(m=>m.id!=='gemini:gemini-2.5-flash-lite');const sel=$('lvmodel');
+  if(g.models.length){sel.innerHTML=g.models.map(m=>'<option value="'+m.id+'">'+lvName(m.id)+'</option>').join('');
+   const pref=g.models.find(m=>/flash-lite/.test(m.id));if(pref)sel.value=pref.id;
+   $('lvstatus').textContent=g.models.length+' models available with your key. Pick one and press Start.';$('lvstart').disabled=false}
+  else{sel.innerHTML='<option>no model available</option>';
+   $('lvstatus').textContent='No model available yet. '+(g.warnings.join(' ')||'')+' To enable: put GEMINI_API_KEY=your key and GEMINI_FREE_TIER_CONFIRMED=1 in the .env file, then restart the server. Saved history below still works.'}
+ }catch(e){$('lvstatus').textContent='Could not load models: '+e.message}
+ lvPoll(true)}
+function lvRender(j,rows){
+ const m=(j.models&&j.models[0])||lv.model;const mine=rows.filter(r=>r.model===m);
+ const cats={};mine.forEach(r=>{const c=cats[r.category]||(cats[r.category]={ok:0,right:0,all:0});c.all++;if(r.status==='ok'){c.ok++;if(String(r.correct).toLowerCase()==='true')c.right++}});
+ const ok=mine.filter(r=>r.status==='ok'),right=ok.filter(r=>String(r.correct).toLowerCase()==='true');
+ const byId={};mine.forEach(r=>byId[r.id]=r);let pairs=0,both=0;
+ mine.forEach(r=>{if(r.id.endsWith('-counterfactual')){const o=byId[r.id.replace(/-counterfactual$/,'')];if(o&&o.status==='ok'&&r.status==='ok'){pairs++;if(String(o.correct).toLowerCase()==='true'&&String(r.correct).toLowerCase()==='true')both++}}});
+ let h='<div class="mcard"><h3>'+esc(lvName(m))+'<span class="tag '+(j.state==='complete'?'':'part')+'">'+esc(j.state.replace(/_/g,' '))+'</span></h3><div class="kpis">'
+ +'<div class="kpi"><b>'+(ok.length?pct(right.length,ok.length):'n/a')+'</b><span>correct on valid answers</span></div>'
+ +'<div class="kpi"><b>'+ok.length+' / '+j.done+'</b><span>valid / asked so far</span></div>'
+ +'<div class="kpi"><b>'+(pairs?both+' / '+pairs:'n/a')+'</b><span>twin pairs both correct</span></div></div>';
+ Object.keys(cats).sort().forEach(k=>{const c=cats[k],a=c.ok?Math.round(100*c.right/c.ok):null;
+  h+='<div class="row"><span class="nm">'+k+'</span><div class="bar"><i class="'+(a===null?'':a>=80?'hi':a>=40?'mid':'lo')+'" style="width:'+(a||0)+'%"></i></div><span class="v">'+(a===null?'n/a':a+'%')+' <small>('+c.ok+'/'+c.all+' valid)</small></span></div>'});
+ $('lvres').innerHTML=mine.length?h+'</div>':'';$('lvcard').classList.toggle('hide',!mine.length);
+ const wrong=ok.length-right.length,err=mine.length-ok.length,pend=Math.max(0,j.total-mine.length);
+ $('lvcnt').innerHTML=[[right.length,'Correct'],[wrong,'Incorrect'],[err,'API errors'],[pend,'Pending']].map(x=>'<div class="kpi"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');$('lvcnt').classList.remove('hide')}
+async function lvPoll(once){
+ try{
+  const j=await lvApi('/api/benchmark/status');const running=j.state==='running';
+  const sg=j.mode==='single';$('lvprog').classList.toggle('hide',!j.total||sg);$('lvprog').max=j.total||1;$('lvprog').value=j.done;
+  $('lvmsg').textContent=(j.total&&!sg)?(j.state.replace(/_/g,' ')+': '+j.done+' of '+j.total+' calls'+(j.error?'. '+j.error:'')):'';
+  const cur=lvName((j.models&&j.models[0])||'');const picked=lvName($('lvmodel').value);
+  $('lvstop').disabled=!running;$('lvresume').disabled=!(j.state==='paused'||j.state==='complete_with_errors')||j.mode==='single';
+  $('lvresume').textContent=cur&&!$('lvresume').disabled?'Resume the '+cur+' run':'Resume';
+  $('lvstart').disabled=running||!$('lvmodel').value.startsWith('gemini');
+  $('lvstart').textContent='Start benchmark with '+(picked||'the selected model');
+  $('lvmodel').disabled=running;$('lvsize').disabled=running;$('lvtwins').disabled=running;
+  let hint='';
+  if(j.mode==='single'&&j.total)hint='The last run was a single-puzzle test from Puzzle Factory, so no batch run is shown here.';
+  else if(running)hint='A benchmark of '+cur+' is running. To test a different model: press Pause / Stop, wait a moment, choose the model, then press Start.';
+  else if(cur&&j.total&&cur!==picked)hint='The run below is from the last benchmark ('+cur+'). You selected '+picked+', so press Start to test it. "Resume" would only continue the '+cur+' run.';
+  $('lvhint').textContent=hint;$('lvhint').style.display=hint?'block':'none';
+  if(j.mode==='single'){$('lvres').innerHTML='';$('lvcard').classList.add('hide');$('lvcnt').classList.add('hide');$('lvcsv').classList.add('hide')}
+  else if(j.total&&j.models){const rows=await lvApi('/api/results');lvRender(j,rows);
+   if(j.run_id&&rows.length){$('lvcsv').classList.remove('hide');$('lvcsv').innerHTML='<a class="dl" href="/api/history/'+j.run_id+'">Download current run CSV</a><a class="dl" href="/api/history/'+j.run_id+'/json">Download current run JSON</a><span class="note">Saved on this computer: results/experiments/'+j.run_id+'.csv</span>'}}
+  if(running){lv.was=true;clearTimeout(lv.timer);lv.timer=setTimeout(lvPoll,2500)}else if(lv.was){lv.was=false;loadScores()}
+ }catch(e){$('lvmsg').textContent=e.message}}
+$('lvstart').onclick=async()=>{
+ const n=16*(+$('lvsize').value)*($('lvtwins').checked?2:1);
+ if(!confirm('Send about '+n+' real requests to Google using the key in your .env file?'))return;
+ try{lv.model=$('lvmodel').value;$('lvstart').disabled=true;
+  await lvApi('/api/gateway/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({models:[lv.model],per_group:+$('lvsize').value,paired:$('lvtwins').checked,free_only:true,category:'',difficulty:'',tokens:2048,delay:6})});
+  lvPoll()}catch(e){$('lvmsg').textContent=e.message;$('lvstart').disabled=false}};
+$('lvstop').onclick=async()=>{try{await lvApi('/api/gateway/stop',{method:'POST'});setTimeout(lvPoll,1500)}catch(e){$('lvmsg').textContent=e.message}};
+$('lvresume').onclick=async()=>{try{await lvApi('/api/gateway/resume',{method:'POST'});lvPoll()}catch(e){$('lvmsg').textContent=e.message}};
+/* ---------- history (batch in the lab, single in the factory) ---------- */
+function tagsFor(r){return '<span class="tag '+(r.status==='Complete'?'':r.status==='Failed'?'bad':'part')+'">'+r.status+'</span>'+(r.historical?'<span class="tag hist">Historical (saved evidence)</span>':'')}
+function runCard(r,base){
+ const fam=Object.keys(r.by_cat).sort();
+ let h='<div class="mcard"><h3>'+esc(lvName(r.models[0]||''))+tagsFor(r)+'</h3><div class="kpis">'
+ +'<div class="kpi"><b>'+pct(r.correct,r.valid)+'</b><span>correct on valid answers</span></div>'
+ +'<div class="kpi"><b>'+r.valid+' / '+(r.planned||r.rows)+'</b><span>answers received</span></div>'
+ +'<div class="kpi"><b>'+(r.pairs?r.both+' / '+r.pairs:'n/a')+'</b><span>twin pairs both correct</span></div></div>';
+ fam.forEach(k=>{const c=r.by_cat[k],a=c.valid?Math.round(100*c.correct/c.valid):null,b=base[k]!=null?Math.round(100*base[k])+'%':'?';
+  h+='<div class="row"><span class="nm">'+k+'</span><div class="bar"><i class="'+(a===null?'':a>=80?'hi':a>=40?'mid':'lo')+'" style="width:'+(a||0)+'%"></i></div><span class="v">'+(a===null?'n/a':a+'%')+' <small>(chance '+b+'; '+c.valid+'/'+c.asked+' valid)</small></span></div>'});
+ if(r.status==='Partial')h+='<p class="note">Partial: not every planned question was answered (for example a free-tier quota stop or a manual pause). Read it as a sample.</p>';
+ h+='<a class="dl" href="'+r.url+'">Download CSV</a>'+(r.json_url?'<a class="dl" href="'+r.json_url+'">Download JSON</a>':'')+'</div>';
+ return h}
+function smallRun(r){return '<div class="small-run"><b>'+esc(lvName(r.models[0]||'?'))+'</b>'+tagsFor(r)+'<span>'+r.valid+' valid of '+r.rows+' asked; correct '+pct(r.correct,r.valid)+'</span><span class="note">Tiny sample, not a benchmark result.</span><a href="'+r.url+'">CSV</a>'+(r.json_url?' <a href="'+r.json_url+'">JSON</a>':'')+'</div>'}
+function singleRow(r){return '<tr><td>'+esc(lvName(r.models[0]||'?'))+'</td><td>'+esc(r.puzzle||'')+'</td><td>'+esc(r.original||'')+'</td><td>'+esc(r.twin||'')+'</td><td>'+pct(r.correct,r.valid)+'</td><td>'+tagsFor(r)+'</td><td><a href="'+r.url+'">CSV</a>'+(r.json_url?' <a href="'+r.json_url+'">JSON</a>':'')+'</td></tr>'}
+async function loadScores(e){
+ try{
+  e=e||await (await fetch('/api/evidence?t='+Date.now(),{cache:'no-store'})).json();
+  const base=(e.validation&&e.validation.majority_answer_baseline_in_sample)||{};
+  const all=e.evidence_runs||[];
+  const singles=all.filter(r=>r.mode==='single').sort((a,b)=>b.run_id<a.run_id?-1:1);
+  const batches=all.filter(r=>r.mode!=='single');
+  const big=batches.filter(r=>r.valid>=10).sort((a,b)=>b.rows-a.rows),small=batches.filter(r=>r.valid<10);
+  let h=big.length?big.map(r=>runCard(r,base)).join(''):'<p class="note">No batch benchmark with 10 or more valid answers yet. Start one above.</p>';
+  if(small.length)h+='<details style="margin:10px 0"><summary>'+small.length+' small, partial or failed batch run(s) (shown, not hidden)</summary>'+small.map(smallRun).join('')+'</details>';
+  $('res').innerHTML=h;$('resstamp').textContent='Updated '+new Date().toLocaleTimeString();
+  $('singlehist').innerHTML=singles.length?'<p class="note">One puzzle pair per row, so 100% (2/2) is not a benchmark accuracy.</p><table class="rt"><tr><th>Model</th><th>Puzzle</th><th>Original</th><th>Twin</th><th>Correct on valid</th><th>Status</th><th>Files</th></tr>'+singles.map(singleRow).join('')+'</table>':'<p class="note">No single-puzzle test yet.</p>';
+  if(V.ready)vEvidence(e)
+ }catch(err){$('res').textContent='Could not load history: '+err.message}}
+$('load').onclick=async()=>{const b=$('load');b.disabled=true;b.textContent='Refreshing...';try{await loadScores()}catch(x){}b.disabled=false;b.textContent='Refresh history'};
+/* ---------- start ---------- */
+smInit();lvInit();loadScores();showTab(location.hash.slice(1)||'factory');
+</script></body></html>

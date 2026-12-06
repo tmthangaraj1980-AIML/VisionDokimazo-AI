@@ -1,0 +1,2 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+counting-easy-42,counting,easy,original,0,,error,HTTP 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit,,0.609,google/gemma-4-31b-it:free,2026-12-03T11:47:25.822163+00:00,,1

@@ -1,0 +1,41 @@
+{
+  "key": "single-grid-easy-142-82e315db",
+  "category": "grid",
+  "difficulty": "easy",
+  "seed": 142,
+  "validation": {
+    "original": "PASS",
+    "twin": "PASS"
+  },
+  "tasks": [
+    {
+      "id": "warehouse-grid-easy-142",
+      "category": "grid",
+      "difficulty": "easy",
+      "seed": 142,
+      "question": "Give the row,column of the red package in the storage rack.",
+      "answer": "1,3",
+      "variant": "original",
+      "image": "../results/single/single-grid-easy-142-82e315db/warehouse-grid-easy-142.png",
+      "image_ref": "results/single/single-grid-easy-142-82e315db/warehouse-grid-easy-142.png",
+      "image_sha256": "82e315db13f5693e1b094d2b480d984f202625e2da2efef7be6f2f16aacce4b3",
+      "validation_status": "PASS",
+      "mode": "single"
+    },
+    {
+      "id": "warehouse-grid-easy-142-counterfactual",
+      "category": "grid",
+      "difficulty": "easy",
+      "seed": 142,
+      "question": "Give the row,column of the red package in the storage rack.",
+      "answer": "3,1",
+      "variant": "counterfactual",
+      "image": "../results/single/single-grid-easy-142-82e315db/warehouse-grid-easy-142-counterfactual.png",
+      "image_ref": "results/single/single-grid-easy-142-82e315db/warehouse-grid-easy-142-counterfactual.png",
+      "image_sha256": "91ff0b41e7a7fe744ff46084259a82442ea105e83c77c75b35567d224b3318c5",
+      "validation_status": "PASS",
+      "mode": "single"
+    }
+  ],
+  "note": "Images are the exact bytes shown on screen; SHA-256 matched before testing."
+}

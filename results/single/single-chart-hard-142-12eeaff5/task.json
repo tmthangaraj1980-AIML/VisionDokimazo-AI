@@ -1,0 +1,41 @@
+{
+  "key": "single-chart-hard-142-12eeaff5",
+  "category": "chart",
+  "difficulty": "hard",
+  "seed": 142,
+  "validation": {
+    "original": "PASS",
+    "twin": "PASS"
+  },
+  "tasks": [
+    {
+      "id": "warehouse-chart-hard-142",
+      "category": "chart",
+      "difficulty": "hard",
+      "seed": 142,
+      "question": "What is the total number of units of Motors, Valves and Cables in stock?",
+      "answer": "155",
+      "variant": "original",
+      "image": "../results/single/single-chart-hard-142-12eeaff5/warehouse-chart-hard-142.png",
+      "image_ref": "results/single/single-chart-hard-142-12eeaff5/warehouse-chart-hard-142.png",
+      "image_sha256": "12eeaff5a01526d9091939ba368e7b8ef9994117ee08719d04c099a893804aff",
+      "validation_status": "PASS",
+      "mode": "single"
+    },
+    {
+      "id": "warehouse-chart-hard-142-counterfactual",
+      "category": "chart",
+      "difficulty": "hard",
+      "seed": 142,
+      "question": "What is the total number of units of Motors, Valves and Cables in stock?",
+      "answer": "160",
+      "variant": "counterfactual",
+      "image": "../results/single/single-chart-hard-142-12eeaff5/warehouse-chart-hard-142-counterfactual.png",
+      "image_ref": "results/single/single-chart-hard-142-12eeaff5/warehouse-chart-hard-142-counterfactual.png",
+      "image_sha256": "177ea79cbc74e37a7134c8d38174c1044541577e565686646fc30a3c73711ce5",
+      "validation_status": "PASS",
+      "mode": "single"
+    }
+  ],
+  "note": "Images are the exact bytes shown on screen; SHA-256 matched before testing."
+}

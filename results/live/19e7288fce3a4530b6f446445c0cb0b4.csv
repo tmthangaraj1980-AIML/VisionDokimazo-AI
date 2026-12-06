@@ -1,0 +1,28 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+warehouse-counting-easy-100,counting,easy,original,1,1,ok,,True,13.688,gemini:gemini-3.6-flash,2026-12-06T07:07:01.806996+00:00,STOP,1
+warehouse-counting-medium-100,counting,medium,original,4,4,ok,,True,2.797,gemini:gemini-3.6-flash,2026-12-06T07:07:10.634366+00:00,STOP,1
+warehouse-counting-hard-100,counting,hard,original,1,1,ok,,True,3.36,gemini:gemini-3.6-flash,2026-12-06T07:07:20.021903+00:00,STOP,1
+warehouse-spatial-easy-100,spatial,easy,original,red,red,ok,,True,3.141,gemini:gemini-3.6-flash,2026-12-06T07:07:29.172007+00:00,STOP,1
+warehouse-spatial-medium-100,spatial,medium,original,teal,teal,ok,,True,4.516,gemini:gemini-3.6-flash,2026-12-06T07:07:39.709270+00:00,STOP,1
+warehouse-spatial-hard-100,spatial,hard,original,green,green,ok,,True,2.703,gemini:gemini-3.6-flash,2026-12-06T07:07:48.436311+00:00,STOP,1
+warehouse-chart-easy-100,chart,easy,original,Motors,Motors,ok,,True,1.797,gemini:gemini-3.6-flash,2026-12-06T07:07:56.256248+00:00,STOP,1
+warehouse-chart-medium-100,chart,medium,original,-50,-50,ok,,True,9.422,gemini:gemini-3.6-flash,2026-12-06T07:59:33.511972+00:00,STOP,1
+warehouse-chart-hard-100,chart,hard,original,100,100,ok,,True,9.656,gemini:gemini-3.6-flash,2026-12-06T07:59:49.189509+00:00,STOP,1
+warehouse-grid-easy-100,grid,easy,original,"3,3","3,3",ok,,True,2.266,gemini:gemini-3.6-flash,2026-12-06T07:59:57.478572+00:00,STOP,1
+warehouse-grid-medium-100,grid,medium,original,"4,2","4,2",ok,,True,2.375,gemini:gemini-3.6-flash,2026-12-06T08:00:05.863107+00:00,STOP,1
+warehouse-grid-hard-100,grid,hard,original,"5,4","5,4",ok,,True,2.891,gemini:gemini-3.6-flash,2026-12-06T08:00:26.584536+00:00,STOP,1
+warehouse-pattern-easy-100,pattern,easy,original,red,Red,ok,,True,2.766,gemini:gemini-3.6-flash,2026-12-06T08:00:35.378021+00:00,STOP,1
+warehouse-pattern-medium-100,pattern,medium,original,blue,Blue,ok,,True,10.89,gemini:gemini-3.6-flash,2026-12-06T08:00:52.286369+00:00,STOP,1
+warehouse-pattern-hard-100,pattern,hard,original,green,Green,ok,,True,7.515,gemini:gemini-3.6-flash,2026-12-06T08:01:05.826170+00:00,STOP,1
+warehouse-maze-expert-100,maze,expert,original,7,"7 moves: (0,3) - RED!
+
+Wait, is 7 the minimum?
+Manhattan distance is |6-0| + |2-3| = 6 + 1 = 7 moves.
+Since Manhattan distance is 7 and we found a valid path of 7 moves, 7 is guaranteed to be the absolute minimum possible number of moves!",truncated,,,104.109,gemini:gemini-3.6-flash,2026-12-06T08:02:55.955625+00:00,length,2
+warehouse-counting-easy-100-counterfactual,counting,easy,counterfactual,0,0,ok,,True,93.891,gemini:gemini-3.6-flash,2026-12-06T08:04:35.843698+00:00,STOP,2
+warehouse-counting-medium-100-counterfactual,counting,medium,counterfactual,5,5,ok,,True,46.391,gemini:gemini-3.6-flash,2026-12-06T08:05:28.254633+00:00,STOP,1
+warehouse-counting-hard-100-counterfactual,counting,hard,counterfactual,2,2,ok,,True,3.484,gemini:gemini-3.6-flash,2026-12-06T08:05:37.763055+00:00,STOP,1
+warehouse-spatial-easy-100-counterfactual,spatial,easy,counterfactual,green,green,ok,,True,5.093,gemini:gemini-3.6-flash,2026-12-06T08:05:48.869088+00:00,STOP,1
+warehouse-spatial-medium-100-counterfactual,spatial,medium,counterfactual,orange,orange,ok,,True,178.187,gemini:gemini-3.6-flash,2026-12-06T08:08:53.074539+00:00,STOP,2
+warehouse-spatial-hard-100-counterfactual,spatial,hard,counterfactual,teal,teal,ok,,True,73.641,gemini:gemini-3.6-flash,2026-12-06T08:10:12.717520+00:00,STOP,1
+warehouse-chart-easy-100-counterfactual,chart,easy,counterfactual,Sensors,Sensors,ok,,True,3.485,gemini:gemini-3.6-flash,2026-12-06T08:10:22.222400+00:00,STOP,1

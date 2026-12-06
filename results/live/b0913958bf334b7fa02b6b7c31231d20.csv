@@ -1,0 +1,17 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+warehouse-counting-easy-100,counting,easy,original,1,1,ok,,True,80.437,gemini:gemini-3.8-flash,2026-12-05T17:19:06.238858+00:00,STOP,1
+warehouse-counting-medium-100,counting,medium,original,4,4,ok,,True,60.594,gemini:gemini-3.8-flash,2026-12-05T17:20:12.855928+00:00,STOP,1
+warehouse-counting-hard-100,counting,hard,original,1,,error,"HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/g",,0.266,gemini:gemini-3.8-flash,2026-12-05T18:27:53.955478+00:00,,3
+warehouse-spatial-easy-100,spatial,easy,original,red,red,ok,,True,80.172,gemini:gemini-3.8-flash,2026-12-05T17:23:21.131182+00:00,STOP,1
+warehouse-spatial-medium-100,spatial,medium,original,teal,teal,ok,,True,50.61,gemini:gemini-3.8-flash,2026-12-05T17:24:17.778369+00:00,STOP,1
+warehouse-spatial-hard-100,spatial,hard,original,green,green,ok,,True,142.063,gemini:gemini-3.8-flash,2026-12-05T17:26:45.848819+00:00,STOP,2
+warehouse-chart-easy-100,chart,easy,original,Motors,Motors,ok,,True,82.984,gemini:gemini-3.8-flash,2026-12-05T17:28:14.869518+00:00,STOP,1
+warehouse-chart-medium-100,chart,medium,original,-50,-50,ok,,True,2644.5,gemini:gemini-3.8-flash,2026-12-05T18:12:25.397599+00:00,STOP,2
+warehouse-chart-hard-100,chart,hard,original,100,100,ok,,True,41.406,gemini:gemini-3.8-flash,2026-12-05T18:13:12.840269+00:00,STOP,1
+warehouse-grid-easy-100,grid,easy,original,"3,3","3,3",ok,,True,35.812,gemini:gemini-3.8-flash,2026-12-05T18:13:54.655239+00:00,STOP,1
+warehouse-grid-medium-100,grid,medium,original,"4,2","4,2",ok,,True,48.922,gemini:gemini-3.8-flash,2026-12-05T18:14:49.588750+00:00,STOP,1
+warehouse-grid-hard-100,grid,hard,original,"5,4",,error,RemoteDisconnected,,188.625,gemini:gemini-3.8-flash,2026-12-05T18:18:04.227890+00:00,,2
+warehouse-pattern-easy-100,pattern,easy,original,red,Red,ok,,True,34.766,gemini:gemini-3.8-flash,2026-12-05T18:18:45.029025+00:00,STOP,1
+warehouse-pattern-medium-100,pattern,medium,original,blue,,error,"HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/g",,0.234,gemini:gemini-3.8-flash,2026-12-05T18:18:51.288837+00:00,,1

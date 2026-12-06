@@ -1,0 +1,3 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+warehouse-chart-easy-100,chart,easy,original,Motors,Motors,ok,,True,149.594,gemini:gemini-3.8-flash,2026-12-05T17:06:57.976478+00:00,STOP,2
+warehouse-chart-easy-100-counterfactual,chart,easy,counterfactual,Sensors,Sensors,ok,,True,66.485,gemini:gemini-3.8-flash,2026-12-05T17:14:41.105257+00:00,STOP,3

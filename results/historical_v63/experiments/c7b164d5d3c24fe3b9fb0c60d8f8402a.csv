@@ -1,0 +1,4 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+counting-easy-42,counting,easy,original,0,0,ok,,True,57.282,gemini:gemini-3.6-flash,2026-12-04T01:44:05.016234+00:00,STOP,1
+counting-easy-42,counting,easy,original,0,0,ok,,True,4.297,gemini:gemini-3.5-flash-lite,2026-12-04T01:44:10.343297+00:00,STOP,1
+counting-easy-42,counting,easy,original,0,,error,TimeoutError,,90.094,gemini:gemini-3.5-flash,2026-12-04T01:45:41.457414+00:00,,1

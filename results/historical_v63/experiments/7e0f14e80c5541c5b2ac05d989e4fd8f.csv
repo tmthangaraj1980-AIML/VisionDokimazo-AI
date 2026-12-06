@@ -1,0 +1,11 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+counting-easy-42,counting,easy,original,0,"[0.0:] Let's count the objects we can see,
+[2.4:] And find the ones that are bright blue,
+[4.8:] Are there any circles of that hue?
+[7.2:] Are there any squares of that hue?
+[9.6:] I see some red and I see some green,
+[12.0:] But no blue objects can be seen.
+[14.4:] So the answer is easy and true,
+[16.8:] There are zero objects that are blue.
+[19.2:] The answer is zero.
+[21.6:24.0] (Zero blue objects.)",ok,,False,18.671,google/lyria-3-clip-preview,2026-12-03T11:48:20.606376+00:00,stop,1

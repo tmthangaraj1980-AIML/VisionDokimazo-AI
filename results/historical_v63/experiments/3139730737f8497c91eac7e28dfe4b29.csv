@@ -1,0 +1,11 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+maze-expert-42,maze,expert,original,14,"Dark] [White] [Dark] [White] [White]  -- WAIT! Is row 4 col 2 dark?
+Let's count rows:
+1st row: Green + 6 white
+2nd row: 2 white, 2 dark, 1 white, 1 dark, 1 white
+3rd row: 1 dark, 1 white, 2 dark, 3 white
+4th row: 1 dark, 4 white, 1 dark, 1 white
+5th row: 1 dark, 1 white, 1 dark, 1 white, 1 dark, 2 white  -> WAIT!
+Let's check 5th row:
+Col 0: dark
+Col ",truncated,,,38.312,gemini:gemini-3.6-flash,2026-12-04T10:54:34.150025+00:00,length,1

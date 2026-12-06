@@ -1,0 +1,3 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+counting-medium-42,counting,medium,original,2,2,ok,,True,5.672,gemini:gemini-3.6-flash,2026-12-04T10:32:27.137686+00:00,STOP,1
+counting-medium-42,counting,medium,original,2,2,ok,,True,1.344,gemini:gemini-3.5-flash-lite,2026-12-04T10:32:30.491758+00:00,STOP,1

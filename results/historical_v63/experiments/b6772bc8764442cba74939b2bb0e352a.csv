@@ -1,0 +1,7 @@
+id,category,difficulty,variant,answer,response,status,error,correct,latency,model,timestamp,finish_reason,attempts
+chart-hard-42,chart,hard,original,170,170,ok,,True,68.75,gemini:gemini-3.6-flash,2026-12-04T11:10:09.359759+00:00,STOP,1
+chart-hard-42,chart,hard,original,170,170,ok,,True,2.781,gemini:gemini-3.5-flash-lite,2026-12-04T11:10:17.158695+00:00,STOP,1
+chart-hard-42-dim,chart,hard,dim,170,170,ok,,True,31.062,gemini:gemini-3.6-flash,2026-12-04T11:10:53.244747+00:00,STOP,1
+chart-hard-42-dim,chart,hard,dim,170,170,ok,,True,3.391,gemini:gemini-3.5-flash-lite,2026-12-04T11:11:01.630202+00:00,STOP,1
+chart-hard-42-contrast,chart,hard,contrast,170,,error,TimeoutError,,90.125,gemini:gemini-3.6-flash,2026-12-04T11:12:36.764075+00:00,,1
+chart-hard-42-contrast,chart,hard,contrast,170,170,ok,,True,5.11,gemini:gemini-3.5-flash-lite,2026-12-04T11:12:46.891939+00:00,STOP,1

@@ -1,0 +1,67 @@
+{
+  "dataset": "warehouse_dataset",
+  "generator_version": "final-1",
+  "seed": 100,
+  "n_per_level": 12,
+  "originals": 192,
+  "counterfactuals": 192,
+  "negative_controls": {
+    "total": 384,
+    "decoded_matches_reference": 384,
+    "wrong_answer_rejected": 384,
+    "wrong_question_rejected": 384,
+    "blank_rejected": 384,
+    "one_pixel_flip_rejected": 384,
+    "theme_pixel_swap_rejected": 384
+  },
+  "counterfactual_answer_changed": 192,
+  "tasks_per_family_level": {
+    "counting/easy": 12,
+    "counting/medium": 12,
+    "counting/hard": 12,
+    "spatial/easy": 12,
+    "spatial/medium": 12,
+    "spatial/hard": 12,
+    "chart/easy": 12,
+    "chart/medium": 12,
+    "chart/hard": 12,
+    "grid/easy": 12,
+    "grid/medium": 12,
+    "grid/hard": 12,
+    "pattern/easy": 12,
+    "pattern/medium": 12,
+    "pattern/hard": 12,
+    "maze/expert": 12
+  },
+  "background_theme_counts": {
+    "1": 49,
+    "3": 52,
+    "2": 46,
+    "0": 45
+  },
+  "question_templates": {
+    "counting": 1,
+    "spatial": 1,
+    "chart": 3,
+    "grid": 1,
+    "pattern": 1,
+    "maze": 1
+  },
+  "distinct_answers": {
+    "counting": 6,
+    "spatial": 6,
+    "chart": 25,
+    "grid": 16,
+    "pattern": 6,
+    "maze": 6
+  },
+  "majority_answer_baseline_in_sample": {
+    "chart": 0.1388888888888889,
+    "counting": 0.3055555555555556,
+    "grid": 0.1388888888888889,
+    "maze": 0.3333333333333333,
+    "pattern": 0.3055555555555556,
+    "spatial": 0.25
+  },
+  "note": "Baselines are in-sample floors, not held-out evaluation. No model results are included."
+}

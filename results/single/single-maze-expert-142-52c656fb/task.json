@@ -1,0 +1,41 @@
+{
+  "key": "single-maze-expert-142-52c656fb",
+  "category": "maze",
+  "difficulty": "expert",
+  "seed": 142,
+  "validation": {
+    "original": "PASS",
+    "twin": "PASS"
+  },
+  "tasks": [
+    {
+      "id": "warehouse-maze-expert-142",
+      "category": "maze",
+      "difficulty": "expert",
+      "seed": 142,
+      "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+      "answer": "9",
+      "variant": "original",
+      "image": "../results/single/single-maze-expert-142-52c656fb/warehouse-maze-expert-142.png",
+      "image_ref": "results/single/single-maze-expert-142-52c656fb/warehouse-maze-expert-142.png",
+      "image_sha256": "52c656fbe650be9951907db2080ebf3590f73327798e8ef797c2bfb94b3f5409",
+      "validation_status": "PASS",
+      "mode": "single"
+    },
+    {
+      "id": "warehouse-maze-expert-142-counterfactual",
+      "category": "maze",
+      "difficulty": "expert",
+      "seed": 142,
+      "question": "What is the minimum number of horizontal or vertical moves from the green robot to the red destination without entering dark cells? Reply with a number.",
+      "answer": "11",
+      "variant": "counterfactual",
+      "image": "../results/single/single-maze-expert-142-52c656fb/warehouse-maze-expert-142-counterfactual.png",
+      "image_ref": "results/single/single-maze-expert-142-52c656fb/warehouse-maze-expert-142-counterfactual.png",
+      "image_sha256": "89e35331cc4be4cd50065723b637014582d33d549adffa3ebe203a7f38c0e4c3",
+      "validation_status": "PASS",
+      "mode": "single"
+    }
+  ],
+  "note": "Images are the exact bytes shown on screen; SHA-256 matched before testing."
+}
